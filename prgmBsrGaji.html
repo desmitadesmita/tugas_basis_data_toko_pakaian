@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="TotalGaji.php" method="post">
+    <fieldset>
+        <legend>GAJI PEGAWAI</legend>
+        Nama Pegawai : <input type="text" name="nama" placeholder="Nama Pegawai"><br><br>
+        golongan:
+        <select name="golongan">
+            <option value="">--Pilih Golongan--</option>
+            <option value="gol1">1</option>
+            <option value="gol2">2</option>
+            <option value="gol3">3</option>
+            <option value="gol4">4</option>
+        </select><br><br>
+        tunjangan keluarga:
+        <input type="radio" name="status" value="menikah">Menikah>
+        <input type="radio" name="status" value="belum menikah">Belum Menikah<br><br>
+
+        jumlah anak : <input type="number" name="anak" max="3" min="0" placeholder="Jumlah Anak"><br><br>
+        jumblah_lembur: <input type="number" name="lembur" max="30" placeholder="Gaji Lembur/Jam"><br><br>
+
+        <div class="button">
+                <input type="submit" value="Kirim">
+                <input type="reset" value="Reset">
+            </div>
+    </fieldset>
+    </form>
+</body>
+</html>
+
